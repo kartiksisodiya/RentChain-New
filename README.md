@@ -20,12 +20,10 @@ The project focuses on transparency, efficiency, and user-friendly interactions 
 
 ## 🛠️ Tech Stack
 
-- **Frontend:**React , Tailwind
-- **Backend:**Express , Nodejs
-- **Database:**MongoDB 
-- **Styling:** Modern CSS (Flexbox / Grid)  , Tailwind
-- **Deployment:** Netlify  & Render 
-
+- **Frontend:** React, Tailwind CSS  
+- **Backend:** Node.js, Express  
+- **Database:** MongoDB  
+- **Deployment:** Netlify (Frontend), Render (Backend)
 
 ---
 
@@ -37,43 +35,39 @@ git clone https://github.com/your-username/rentchain.git
 Navigate to the project directory
 
 cd rentchain
-Open index.html in your browser
-(or use Live Server in VS Code)
+Install dependencies
 
+npm install
+Start the project
+
+npm run dev
 🌍 Deployment
-This project is deployed using Netlify.
+This project is deployed using Netlify and Render.
 
-Deploy Steps:
+Steps:
+
 Push code to GitHub
 
 Connect repository to Netlify
 
-Set build & publish settings
+Configure build & publish settings
 
-Auto-deploy enabled on every push
+Enable auto-deploy
+```
+---
+### Screenshots
+<table> <tr> <td><img src="https://github.com/user-attachments/assets/56914035-c574-48ba-965a-29162247f10a" width="400"/></td> <td><img src="https://github.com/user-attachments/assets/1eafa041-58ac-49e7-922c-17d42e76e089" width="400"/></td> </tr> <tr> <td><img src="https://github.com/user-attachments/assets/16f53a92-a332-42e3-a3be-b7748db4c742" width="400"/></td> <td><img src="https://github.com/user-attachments/assets/35ac77a7-2a8a-4585-a78b-86c9f8e4214d" width="400"/></td> </tr> <tr> <td><img src="https://github.com/user-attachments/assets/6ce115d2-74fc-406f-a579-afd8095cf744" width="400"/></td> <td><img src="https://github.com/user-attachments/assets/8083a025-e999-4b84-a527-89a3c32350ee" width="400"/></td> </tr> </table>
 
-📸 Screenshots
-<img width="1920" height="1080" alt="Screenshot (520)" src="https://github.com/user-attachments/assets/56914035-c574-48ba-965a-29162247f10a" />
-<img width="1920" height="1080" alt="Screenshot (521)" src="https://github.com/user-attachments/assets/1eafa041-58ac-49e7-922c-17d42e76e089" />
-<img width="1920" height="1080" alt="Screenshot (525)" src="https://github.com/user-attachments/assets/16f53a92-a332-42e3-a3be-b7748db4c742" />
-<img width="1920" height="1080" alt="Screenshot (524)" src="https://github.com/user-attachments/assets/35ac77a7-2a8a-4585-a78b-86c9f8e4214d" />
-<img width="1920" height="1080" alt="Screenshot (523)" src="https://github.com/user-attachments/assets/6ce115d2-74fc-406f-a579-afd8095cf744" />
-<img width="1920" height="1080" alt="Screenshot (522)" src="https://github.com/user-attachments/assets/8083a025-e999-4b84-a527-89a3c32350ee" />
+---
 
-
-
-
-
-
-
-🎯 Use Cases
+### 🎯 UseCase
 College mini / major project
 
 Frontend portfolio project
 
 Prototype for blockchain-based rental platforms
 
-🔮 Future Enhancements
+### 🔮 Future Enhancements
 🔗 Blockchain-based smart contracts
 
 🔐 User authentication
@@ -84,13 +78,12 @@ Prototype for blockchain-based rental platforms
 
 📊 Analytics for property owners
 
-🤝 Contributing
+### 🤝 Contributing
 Contributions are welcome!
 Feel free to fork the repository and submit a pull request.
 
-📜 License
-This project is licensed under the MIT License.
 
-👨‍💻 Author
+
+### 👨‍💻 Author
 Kartik Sisodiya
 B.Tech CSE | Frontend & MERN Developer
